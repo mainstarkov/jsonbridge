@@ -1,5 +1,7 @@
 # JSON Bridge
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=jsonbridge)**
+
 Конвертирует массивы объектов JSON в CSV и таблицы CSV обратно в JSON. Удобно для локальной подготовки выгрузки.
 
 [Открыть демо](https://mainstarkov.github.io/jsonbridge/)
